@@ -1,0 +1,9 @@
+Background 1
+1: mkdir hpcg_run
+2: mv *.dat hpcg_run/
+3: rmdir old_config
+4: tar -cvf hpcg_run.tar hpcg_run && rm -rf hpcg_run
+
+Background 2
+1: tmux new -s build_session
+2: touch build.sh
